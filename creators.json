@@ -1,0 +1,8 @@
+{
+  "creators": [
+    { "name": "Gergő Iván", "url": "https://www.linkedin.com/in/gergoivan/" },
+    { "name": "Pál Benedek", "url": "https://www.linkedin.com/in/palbenedek/" },
+    { "name": "Németh Dávid", "url": "https://www.linkedin.com/in/nemethdavidai/" }
+  ],
+  "posts_per_creator": 5
+}
