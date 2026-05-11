@@ -2,7 +2,7 @@
 
 ## Language
 - Posts are written in Hungarian.
-- Do NOT use Hungarian quotation marks „..." to frame the hook. The hook is just the first line — spoken, not visually quoted. (Quotation marks feel like a constructed device; the line should stand on its own.)
+- Use Hungarian quotation marks „..." on quoted hooks (client objections, FAQ questions, anything that is literally something a person said). This is correct and preferred.
 - Use em-dashes (—) liberally, including for parenthetical asides. This is a real signature of the voice.
 
 ## Hook patterns that work for me
