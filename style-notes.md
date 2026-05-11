@@ -2,7 +2,7 @@
 
 ## Language
 - Posts are written in Hungarian.
-- Use Hungarian quotation marks: „..." (not "...")
+- Do NOT use Hungarian quotation marks „..." to frame the hook. The hook is just the first line — spoken, not visually quoted. (Quotation marks feel like a constructed device; the line should stand on its own.)
 - Use em-dashes (—) liberally, including for parenthetical asides. This is a real signature of the voice.
 
 ## Hook patterns that work for me
@@ -35,7 +35,7 @@ NEVER use:
 
 ## Tone
 - Confident, no hedging. State things plainly.
-- Grounded in real client work and marketing experience. Mention "VibeAI" or "amikor egy ügyfelünknek építettünk…" when relevant.
+- Do NOT name-drop VibeAI inside the story body of a client post. The story works without it and the mention reads as a sales insert. Only use VibeAI in context paragraphs where it's genuinely needed (e.g. introducing who Vince is).
 - Honest about being young when relevant — but lead with the work, not the age.
 - Don't preach. Don't lecture. Show, then observe.
 
@@ -73,18 +73,32 @@ NEVER end with:
 
 ## Composition rules learned from revision
 
+**State the problem explicitly. Don't make the reader infer it.**
+- Vince prefers "Nem az volt a baj, hogy kevés az ügyfél, hanem az, hogy a manuális rendszerek miatt túl sok idő veszett el" over three clever implied sentences ("Ingatlana volt. Érdeklődője volt. A probléma valahol a kettő között volt.").
+- The "Nem... hanem..." construction is a natural way to name the contrast plainly.
+
+**Add the consequence, not just the description.**
+- Don't just describe what was happening — say what it cost: "ezzel sok időt veszítve a vállalkozásnak."
+- The reader shouldn't have to infer the impact.
+
+**Split the story into smaller paragraphs. One task per paragraph.**
+- When describing multiple pain points (e.g. appointments, documents, billing), don't stack them in one paragraph. Each gets its own paragraph break. More breathing room, easier to follow.
+
+**Don't use colloquial slang.**
+- "Belőtték" (nailed/locked in) is too informal. Use neutral Hungarian: "sikerült egyeztetni."
+
+**Constructed punch lines that feel engineered get cut.**
+- "Minden lépés pár perc. Egyenként. Naponta." — this felt like a dramatic device. It was removed. If a beat doesn't arrive naturally, don't force it.
+
+**Conversational connectors over journalistic ones.**
+- "Kiderült hogy" (spoken) beats "Kiderült:" (colon — too editorial/formal).
+
 **Rhythm is the main thing most drafts get wrong.**
 - Vary paragraph opening words deliberately. If three paragraphs in a row start with "A/Az", break the pattern.
-- After a long story paragraph, force a short punch. Before a broad observation, land a pivot sentence first ("Kiderült:", "Aztán megnéztük.", "Ez volt a minta.").
 
 **Solution/result paragraphs must have motion, not enumeration.**
-- Bad: "Egy automatizált időpontfoglaló folyamat, egy sablon-alapú ügyfél-kommunikáció, és egy számlázási automatizáció." (flat noun list — still a bullet list without bullets)
-- Good: "Az időpontfoglalás automatizált lett — nem ment el rá több telefon. Az ügyfél-kommunikáció sablonokra állt — nem kellett minden dokumentumot kézzel összerakni." (each item gets its own before-state and payoff)
+- Bad: "Egy automatizált időpontfoglaló folyamat, egy sablon-alapú ügyfél-kommunikáció, és egy számlázási automatizáció." (flat noun list)
+- Good: "Az időpontfoglalás automatizált lett — nem ment el rá több telefon. Az ügyfél-kommunikáció sablonokra állt — nem kellett minden dokumentumot kézzel összerakni." (each item gets its own before/after)
 
-**VibeAI mentions must be verbs, not standalone facts.**
-- Bad: "Ez volt az egyik első ügyfelünk a VibeAI-nál." (cold factual insert that breaks flow)
-- Good: "Amikor a VibeAI-nál leültünk ezt megnézni..." (woven into the narrative as an action)
-
-**Don't add extra "twist" moves to pad length.**
-- A post that goes: problem → finding → solution → owner's skepticism → observation is one move too many.
-- If the finding itself is the reveal, that's enough. Cut the meta-commentary.
+**Don't add extra moves to pad length.**
+- If the finding itself is the reveal, that's enough. Cut meta-commentary and skepticism twists.
