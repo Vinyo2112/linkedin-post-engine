@@ -58,13 +58,33 @@ Avoid:
 - Total length: 1500–2500 characters is the sweet spot for Vince's posts. Don't pad to fill space; don't truncate to fit a fake limit.
 
 ## Closings that work
+- The strongest closings resolve the opening hook directly — they return to the original image or quote and reframe it. Example: if the hook is a complaint about not having time for clients, the close lands on "Végül volt ideje az ügyfelekre. Az adminisztráció nem szűnt meg — csak már nem ő csinálta."
 - A reframe of the original question, not a CTA. Examples from real posts:
   - "A kérdés nem az, hogy kell-e az AI a magyar KKV-knak. Hanem hogy pontosan melyik folyamatukat lehet megkönnyíteni…"
   - "Pedig pont ez a legkönnyebb rész — csak rá kell nézni a cég napi működésére, és kiderül magától, hol érdemes elindulni."
 - A pointed observation that lands without asking anything.
+- Do NOT introduce a new idea in the closing. Close what was opened.
 
 NEVER end with:
 - "What do you think?" / "Mit gondoltok?" (rhetorical and weak)
 - "DM me to learn more"
 - A hashtag wall
 - "Like and follow for more"
+
+## Composition rules learned from revision
+
+**Rhythm is the main thing most drafts get wrong.**
+- Vary paragraph opening words deliberately. If three paragraphs in a row start with "A/Az", break the pattern.
+- After a long story paragraph, force a short punch. Before a broad observation, land a pivot sentence first ("Kiderült:", "Aztán megnéztük.", "Ez volt a minta.").
+
+**Solution/result paragraphs must have motion, not enumeration.**
+- Bad: "Egy automatizált időpontfoglaló folyamat, egy sablon-alapú ügyfél-kommunikáció, és egy számlázási automatizáció." (flat noun list — still a bullet list without bullets)
+- Good: "Az időpontfoglalás automatizált lett — nem ment el rá több telefon. Az ügyfél-kommunikáció sablonokra állt — nem kellett minden dokumentumot kézzel összerakni." (each item gets its own before-state and payoff)
+
+**VibeAI mentions must be verbs, not standalone facts.**
+- Bad: "Ez volt az egyik első ügyfelünk a VibeAI-nál." (cold factual insert that breaks flow)
+- Good: "Amikor a VibeAI-nál leültünk ezt megnézni..." (woven into the narrative as an action)
+
+**Don't add extra "twist" moves to pad length.**
+- A post that goes: problem → finding → solution → owner's skepticism → observation is one move too many.
+- If the finding itself is the reveal, that's enough. Cut the meta-commentary.
